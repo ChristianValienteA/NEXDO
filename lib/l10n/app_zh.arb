@@ -1,0 +1,33 @@
+{
+  "@@locale": "zh",
+  "emptyTaskList": "没有待办任务",
+  "taskList": "任务列表",
+  "addTask": "添加任务",
+  "deleteTask": "删除任务",
+  "noDescription": "暂无描述",
+  "newTask": "新任务",
+  "newTaskSubtitle": "安排接下来要做的事情。",
+  "taskTitleLabel": "任务标题",
+  "taskTitleHint": "例如：学习 Flutter",
+  "taskTitleRequired": "请输入标题",
+  "taskDescriptionLabel": "任务描述",
+  "taskDescriptionHint": "写下任务的详细信息",
+  "addDateTime": "添加日期和时间",
+  "dateTimeSelected": "已选择日期和时间",
+  "startDateTime": "开始",
+  "endDateTime": "结束",
+  "addStartDateTime": "添加开始日期和时间",
+  "addEndDateTime": "添加结束日期和时间",
+  "startDateTimeRequired": "请选择开始日期和时间",
+  "endDateTimeRequired": "请选择结束日期和时间",
+  "endBeforeStart": "结束时间必须晚于开始时间",
+  "saveTask": "保存任务",
+  "back": "返回",
+  "changeLanguage": "切换语言",
+  "markTaskCompleted": "将 {taskTitle} 标记为已完成",
+  "@markTaskCompleted": {
+    "placeholders": {
+      "taskTitle": {}
+    }
+  }
+}

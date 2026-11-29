@@ -1,0 +1,33 @@
+{
+  "@@locale": "ja",
+  "emptyTaskList": "やるべきタスクはありません",
+  "taskList": "タスク一覧",
+  "addTask": "タスクを追加",
+  "deleteTask": "タスクを削除",
+  "noDescription": "説明なし",
+  "newTask": "新しいタスク",
+  "newTaskSubtitle": "次にやりたいことを整理しましょう。",
+  "taskTitleLabel": "タスクのタイトル",
+  "taskTitleHint": "例：Flutter を学ぶ",
+  "taskTitleRequired": "タイトルを入力してください",
+  "taskDescriptionLabel": "タスクの説明",
+  "taskDescriptionHint": "タスクの詳細を入力してください",
+  "addDateTime": "日時を追加",
+  "dateTimeSelected": "日時を選択しました",
+  "startDateTime": "開始",
+  "endDateTime": "終了",
+  "addStartDateTime": "開始日時を追加",
+  "addEndDateTime": "終了日時を追加",
+  "startDateTimeRequired": "開始日時を選択してください",
+  "endDateTimeRequired": "終了日時を選択してください",
+  "endBeforeStart": "終了は開始より後にしてください",
+  "saveTask": "タスクを保存",
+  "back": "戻る",
+  "changeLanguage": "言語を変更",
+  "markTaskCompleted": "{taskTitle} を完了としてマーク",
+  "@markTaskCompleted": {
+    "placeholders": {
+      "taskTitle": {}
+    }
+  }
+}

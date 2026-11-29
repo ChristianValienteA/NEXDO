@@ -1,0 +1,33 @@
+{
+  "@@locale": "it",
+  "emptyTaskList": "Non ci sono attività da svolgere",
+  "taskList": "Elenco attività",
+  "addTask": "Aggiungi attività",
+  "deleteTask": "Elimina attività",
+  "noDescription": "Nessuna descrizione",
+  "newTask": "Nuova attività",
+  "newTaskSubtitle": "Organizza ciò che vuoi fare dopo.",
+  "taskTitleLabel": "Titolo dell'attività",
+  "taskTitleHint": "Esempio: Studiare Flutter",
+  "taskTitleRequired": "Inserisci un titolo",
+  "taskDescriptionLabel": "Descrizione dell'attività",
+  "taskDescriptionHint": "Scrivi i dettagli della tua attività",
+  "addDateTime": "Aggiungi data e ora",
+  "dateTimeSelected": "Data e ora selezionate",
+  "startDateTime": "Inizio",
+  "endDateTime": "Fine",
+  "addStartDateTime": "Aggiungi data e ora di inizio",
+  "addEndDateTime": "Aggiungi data e ora di fine",
+  "startDateTimeRequired": "Seleziona data e ora di inizio",
+  "endDateTimeRequired": "Seleziona data e ora di fine",
+  "endBeforeStart": "La fine deve essere successiva all'inizio",
+  "saveTask": "Salva attività",
+  "back": "Indietro",
+  "changeLanguage": "Cambia lingua",
+  "markTaskCompleted": "Contrassegna {taskTitle} come completata",
+  "@markTaskCompleted": {
+    "placeholders": {
+      "taskTitle": {}
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "@@locale": "en",
+  "emptyTaskList": "No tasks to do",
+  "taskList": "Task list",
+  "addTask": "Add task",
+  "deleteTask": "Delete task",
+  "noDescription": "No description",
+  "newTask": "New task",
+  "newTaskSubtitle": "Organize what you want to do next.",
+  "taskTitleLabel": "Task title",
+  "taskTitleHint": "Example: Study Flutter",
+  "taskTitleRequired": "Enter a title",
+  "taskDescriptionLabel": "Task description",
+  "taskDescriptionHint": "Write the details of your task",
+  "addDateTime": "Add date and time",
+  "dateTimeSelected": "Date and time selected",
+  "startDateTime": "Start",
+  "endDateTime": "End",
+  "addStartDateTime": "Add start date and time",
+  "addEndDateTime": "Add end date and time",
+  "startDateTimeRequired": "Select a start date and time",
+  "endDateTimeRequired": "Select an end date and time",
+  "endBeforeStart": "The end must be after the start",
+  "saveTask": "Save task",
+  "back": "Back",
+  "changeLanguage": "Change language",
+  "markTaskCompleted": "Mark {taskTitle} as completed",
+  "@markTaskCompleted": {
+    "placeholders": {
+      "taskTitle": {}
+    }
+  }
+}

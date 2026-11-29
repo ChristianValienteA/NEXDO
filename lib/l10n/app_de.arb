@@ -1,0 +1,33 @@
+{
+  "@@locale": "de",
+  "emptyTaskList": "Keine Aufgaben zu erledigen",
+  "taskList": "Aufgabenliste",
+  "addTask": "Aufgabe hinzufügen",
+  "deleteTask": "Aufgabe löschen",
+  "noDescription": "Keine Beschreibung",
+  "newTask": "Neue Aufgabe",
+  "newTaskSubtitle": "Organisiere, was du als Nächstes erledigen möchtest.",
+  "taskTitleLabel": "Titel der Aufgabe",
+  "taskTitleHint": "Beispiel: Flutter lernen",
+  "taskTitleRequired": "Gib einen Titel ein",
+  "taskDescriptionLabel": "Beschreibung der Aufgabe",
+  "taskDescriptionHint": "Schreibe die Details deiner Aufgabe",
+  "addDateTime": "Datum und Uhrzeit hinzufügen",
+  "dateTimeSelected": "Datum und Uhrzeit ausgewählt",
+  "startDateTime": "Beginn",
+  "endDateTime": "Ende",
+  "addStartDateTime": "Startdatum und -uhrzeit hinzufügen",
+  "addEndDateTime": "Enddatum und -uhrzeit hinzufügen",
+  "startDateTimeRequired": "Wähle Startdatum und -uhrzeit aus",
+  "endDateTimeRequired": "Wähle Enddatum und -uhrzeit aus",
+  "endBeforeStart": "Das Ende muss nach dem Beginn liegen",
+  "saveTask": "Aufgabe speichern",
+  "back": "Zurück",
+  "changeLanguage": "Sprache ändern",
+  "markTaskCompleted": "Aufgabe {taskTitle} als erledigt markieren",
+  "@markTaskCompleted": {
+    "placeholders": {
+      "taskTitle": {}
+    }
+  }
+}
